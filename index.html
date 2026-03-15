@@ -1,14 +1,112 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello World</title>
-  <link href='/style.css' rel='stylesheet'>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background-image:url("https://plus.unsplash.com/premium_photo-1679756099005-18998ce9ebc9?q=80&w=801&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+    background-size:cover;
+    background-position:center;
+}
+
+.container{
+    width:350px;
+    text-align:center;
+    color:white;
+}
+
+.logo{
+    font-size:40px;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+h2{
+    margin-bottom:25px;
+    font-weight:500;
+}
+
+.input-box{
+    margin-bottom:15px;
+}
+
+input{
+    width:100%;
+    padding:12px 18px;
+    border-radius:25px;
+    border:1px solid rgba(255,255,255,0.7);
+    background:transparent;
+    color:white;
+    outline:none;
+}
+
+input::placeholder{
+    color:rgba(255,255,255,0.7);
+}
+
+button{
+    width:100%;
+    padding:13px;
+    border:none;
+    border-radius:25px;
+    background:#1e6dfc;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    margin-top:10px;
+}
+
+button:hover{
+    background:#1557cc;
+}
+
+.error{
+    margin-top:10px;
+    color:#ff8080;
+    font-size:14px;
+}
+
+</style>
 </head>
+
 <body>
-  <h1>Hello, world!</h1>
-  <button onclick="console.log('hello');">Press me</button>
-  <script defer type="text/javascript" src="/main.js"></script>
+
+<div class="container">
+
+<div class="logo">R</div>
+
+<h2></h2>
+
+<div class="input-box">
+<input type="text" id="username" placeholder="Account">
+</div>
+
+<div class="input-box">
+<input type="password" id="password" placeholder="Password">
+</div>
+
+<button onclick="login()">Login</button>
+
+<div class="error" id="error"></div>
+
+</div>
+
+<script src="main.js"></script>
+
 </body>
 </html>
